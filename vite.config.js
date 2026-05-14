@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-    base: '/meteor-impact/'
+    base: '/meteor-impact-v02/'
 });
